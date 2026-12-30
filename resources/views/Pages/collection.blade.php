@@ -2,7 +2,7 @@
 <html lang="en">
     @include('head')
 <body>
-    @include('pages.header');
+    @include('Pages.header');
     
 </body>
 </html>

@@ -3,7 +3,7 @@
 @include('head')
 
 <body>
-    @include('pages.header');
+    @include('Pages.header');
 
     <main class="grid mt-[120px] w-full h-max gap-[50px] px-[100px] pb-[50px]">
         <form action="{{ route('addCart') }}" method="POST" class="items-center flex gap-[50px]">

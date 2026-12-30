@@ -42,7 +42,7 @@ class UsersController extends Controller
             }
         }
 
-        return view('pages.details_product', compact('menus', 'randomProducts', 'products', 'rates', 'userHasOrdered'));
+        return view('Pages.details_product', compact('menus', 'randomProducts', 'products', 'rates', 'userHasOrdered'));
     }
 
     public function blog()
@@ -91,7 +91,7 @@ class UsersController extends Controller
 
         $productCategory = Product::where('category', $categoryId)->get();
 
-        return view('pages.category_product', compact('menus', 'productCategory', 'category'));
+        return view('Pages.category_product', compact('menus', 'productCategory', 'category'));
     }
 
     public function showCategory(Request $request)
@@ -104,7 +104,7 @@ class UsersController extends Controller
         $childCategoryIds = $category->children->pluck('id');
         $productCategory = Product::whereIn('category', $childCategoryIds)->get();
 
-        return view('pages.category_product', compact('menus', 'productCategory', 'category'));
+        return view('Pages.category_product', compact('menus', 'productCategory', 'category'));
     }
 
     public function showUser()
@@ -112,7 +112,7 @@ class UsersController extends Controller
         if (Auth::check()) {
             $menus = Menu::orderBy('parent_id')->get();
             $user = User::find(Auth::id());
-            return view('pages.user', compact('menus', 'user'));
+            return view('Pages.user', compact('menus', 'user'));
         }
         return redirect()->route('show-form-login');
     }
@@ -134,7 +134,7 @@ class UsersController extends Controller
         if (Auth::check()) {
             $menus = Menu::orderBy('parent_id')->get();
             $user = User::find(Auth::id());
-            return view('pages.change_user', compact('menus', 'user'));
+            return view('Pages.change_user', compact('menus', 'user'));
         }
         return redirect()->route('show-form-login');
     }
@@ -208,7 +208,7 @@ class UsersController extends Controller
             $totalPrice += $quantity * $price;
         }
 
-        return view('pages.cart_product', compact('menus', 'sizeByProductId', 'products', 'quantityByProductId', 'isEmptyCart', 'totalPrice'));
+        return view('Pages.cart_product', compact('menus', 'sizeByProductId', 'products', 'quantityByProductId', 'isEmptyCart', 'totalPrice'));
     }
 
 
@@ -416,7 +416,7 @@ class UsersController extends Controller
     {
         $order_id = $request->order_id;
 
-        $order = Order::find($order_id);
+        $order = Order::where('user_id', Auth::id())->find($order_id);
 
         if ($order) {
             $order->order_status = 'Yêu cầu hủy';

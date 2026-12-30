@@ -3,7 +3,7 @@
 @include('head')
 
 <body>
-    @include('pages.header')
+    @include('Pages.header')
 
     <main class="grid px-[100px] items-start py-[120px] gap-[30px]">
         <h1 class="font-semibold text-left flex items-center gap-[5px]"><a href="home"

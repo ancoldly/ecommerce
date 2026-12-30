@@ -3,7 +3,7 @@
 @include('head')
 
 <body>
-    @include('pages.header');
+    @include('Pages.header');
 
     <main class="mx-[100px] mt-[80px] py-[50px] flex justify-between">
         <div class="w-full">

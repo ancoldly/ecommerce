@@ -3,7 +3,7 @@
 @include('head')
 
 <body>
-    @include('admin.header')
+    @include('Admin.header')
 
     <section class="w-full flex pt-[120px]">
         @include('Admin.tool')

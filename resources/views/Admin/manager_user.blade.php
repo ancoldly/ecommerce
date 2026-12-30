@@ -3,7 +3,7 @@
 @include('head')
 
 <body class="overflow-x-hidden">
-    @include('admin.header')
+    @include('Admin.header')
 
 
     <section class="w-full flex pt-[120px]">

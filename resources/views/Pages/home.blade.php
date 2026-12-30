@@ -3,7 +3,7 @@
 @include('head')
 
 <body class="overflow-x-hidden">
-    @include('pages.header');
+    @include('Pages.header');
     <main class="grid mt-[80px] w-full h-max gap-[50px]">
         <div class="swiper mySwiper h-full w-full">
             <div class="swiper-wrapper">

@@ -53,10 +53,9 @@ Open `http://localhost:8000/home`. There is no page at `/`.
 
 ### Creating an admin
 
-The code checks `users.role`, but the migrations do not create that column. Add it before you use the admin area:
+Register an account, then change its role in the database:
 
 ```sql
-ALTER TABLE users ADD COLUMN role VARCHAR(20) NOT NULL DEFAULT 'user';
 UPDATE users SET role = 'admin' WHERE email = 'you@example.com';
 ```
 
@@ -76,4 +75,4 @@ public/script/  # Client-side scripts
 
 ## Limitations
 
-This is a learning project. Admin routes do not check the user's role on the server, and several have no authentication middleware. Add both before deploying it.
+This is a learning project. Checkout trusts the total sent by the browser, so recalculate it on the server before taking real orders.

@@ -2,7 +2,7 @@
 <html lang="en">
     @include('head')
 <body>
-    @include('pages.header');
+    @include('Pages.header');
 
     <main class="grid w-full justify-center items-center gap-[20px] py-[10px] mt-[100px] pb-[50px]">
         <div class="grid gap-[10px] py-[20px] bg-blue-50 rounded-[10px] px-[20px] w-full">

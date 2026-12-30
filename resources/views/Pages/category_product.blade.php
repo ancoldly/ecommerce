@@ -3,7 +3,7 @@
 @include('head')
 
 <body>
-    @include('pages.header');
+    @include('Pages.header');
 
     <main class="grid mt-[80px] items-center mx-[100px] justify-center gap-[50px] py-[50px]">
         <div class="grid justify-start items-center gap-[20px]">

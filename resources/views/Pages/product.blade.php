@@ -3,7 +3,7 @@
 @include('head')
 
 <body class="overflow-x-hidden">
-    @include('pages.header');
+    @include('Pages.header');
     <main class="grid mt-[80px] w-full gap-[50px] px-[100px] py-[50px]">
         <div class="flex justify-between items-center">
             <h1 class="font-semibold text-left flex items-center gap-[5px]"><a href="home"

@@ -22,13 +22,13 @@ class AdminController extends Controller
     {
         $menus = Menu::orderBy('parent_id')->get();
 
-        return view('pages.collection', compact('menus'));
+        return view('Pages.collection', compact('menus'));
     }
 
     public function showAdmin()
     {
         $menus = Menu::orderBy('parent_id')->get();
-        return view('admin.admin', compact('menus'));
+        return view('Admin.admin', compact('menus'));
     }
 
     public function showHome()
@@ -41,7 +41,7 @@ class AdminController extends Controller
 
         $admin = User::where('role', 'admin')->first();
 
-        return view('pages.home', compact('menus', 'products', 'randomProducts', 'slides', 'posts', 'admin'));
+        return view('Pages.home', compact('menus', 'products', 'randomProducts', 'slides', 'posts', 'admin'));
     }
 
     public function showManagerUser()
@@ -56,7 +56,7 @@ class AdminController extends Controller
     {
         $products = Product::orderBy('id')->get();
         $categories = Menu::pluck('name', 'id');
-        return view('admin.manager_product', compact('products', 'categories'));
+        return view('Admin.manager_product', compact('products', 'categories'));
     }
 
     public function showSale()
@@ -100,7 +100,7 @@ class AdminController extends Controller
     {
         $menus = Menu::orderBy('parent_id')->get();
 
-        return view('admin.add_product', compact('menus'));
+        return view('Admin.add_product', compact('menus'));
     }
 
     public function createMenu(Request $request)
@@ -227,7 +227,7 @@ class AdminController extends Controller
             return redirect()->back()->with('error', 'Không tìm thấy sản phẩm.');
         }
 
-        return view('admin.edit_product', compact('nextProduct', 'menus'));
+        return view('Admin.edit_product', compact('nextProduct', 'menus'));
     }
     public function deleteProduct(Request $request)
     {

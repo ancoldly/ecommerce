@@ -3,7 +3,7 @@
 @include('head')
 
 <body>
-    @include('pages.header')
+    @include('Pages.header')
 
     <main class="flex px-[100px] items-start py-[120px]">
         @include('Pages.tool_user')

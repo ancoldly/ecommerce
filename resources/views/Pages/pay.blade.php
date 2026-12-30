@@ -3,7 +3,7 @@
 @include('head')
 
 <body class="overflow-x-hidden">
-    @include('pages.header');
+    @include('Pages.header');
 
     <form action="{{ route('order') }}" method="POST">
         @csrf
